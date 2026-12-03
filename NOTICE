@@ -1,0 +1,8 @@
+Hermes Agent for Android (com.hm.ide)
+Copyright (c) 2026 Yhoanes
+
+Includes upstream Hermes Agent (MIT License, Copyright Nous Research):
+  https://github.com/NousResearch/hermes-agent
+
+Includes python-build-standalone CPython 3.14 (PSF License), uv (Apache-2.0/MIT),
+GNU C Library (LGPL-2.1), Termux Bionic bootstrap (GPL/Apache-2.0), and Zstandard (BSD-3).

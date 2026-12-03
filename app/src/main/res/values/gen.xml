@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hermes Agent</string>
+    <string name="oauth_scheme">hermes</string>
+    <integer name="https_server_port">45237</integer>
+</resources>

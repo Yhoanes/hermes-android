@@ -1,0 +1,28 @@
+#!/system/bin/sh
+case "$0" in */*) RBIN="$(cd "${0%/*}" && pwd)" ;; *) RBIN="$(pwd)" ;; esac
+RT="$(cd "$RBIN/.." && pwd)"
+FILES_DIR="$(cd "$RT/.." && pwd)"
+unset LD_LIBRARY_PATH
+unset LD_PRELOAD
+if ! /system/bin/grep -q "atomics" /proc/cpuinfo 2>/dev/null; then
+  if [ -f "$RT/lib/liblse_compat.so" ]; then
+    export LD_PRELOAD="$RT/lib/liblse_compat.so"
+  fi
+fi
+export HOME="${HOME:-$FILES_DIR}"
+export PREFIX="${PREFIX:-$FILES_DIR/usr}"
+export TMPDIR="${TMPDIR:-$PREFIX/tmp}"
+export HERMES_HOME="${HERMES_HOME:-$FILES_DIR/.hermes}"
+export SSL_CERT_FILE="${SSL_CERT_FILE:-$RT/certs/ca-certificates.crt}"
+export CURL_CA_BUNDLE="${CURL_CA_BUNDLE:-$RT/certs/ca-certificates.crt}"
+export REQUESTS_CA_BUNDLE="${REQUESTS_CA_BUNDLE:-$RT/certs/ca-certificates.crt}"
+export UV_LINK_MODE="${UV_LINK_MODE:-copy}"
+export PYTHONUTF8="1"
+export SHELL="${SHELL:-$RBIN/bash}"
+export BROWSER="${BROWSER:-$RBIN/xdg-open}"
+APP_DIR="$RT/hermes-app"
+export HERMES_WEBAPP_DIST="${HERMES_WEBAPP_DIST:-$APP_DIR/dist-webapp}"
+export HERMES_WEB_DIST="${HERMES_WEB_DIST:-$APP_DIR/web-dist}"
+export HERMES_RUNTIME_ROOT="$RT"
+export PYTHONPATH="$APP_DIR/android-shims:$APP_DIR/src:$APP_DIR/site-packages${PYTHONPATH:+:$PYTHONPATH}"
+exec "$RT/bin/python.elf" -m hermes_cli.main "$@"

@@ -1,0 +1,8 @@
+# Hermes Agent for Android — Initial Configuration
+terminal:
+  backend: local
+  timeout: 180
+webapp:
+  enabled: true
+  host: 127.0.0.1
+  port: __HERMES_PORT__

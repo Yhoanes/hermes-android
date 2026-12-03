@@ -1,0 +1,8 @@
+#!/system/bin/sh
+SELF_DIR="${0%/*}"
+PREFIX="${PREFIX:-$(cd "$SELF_DIR/.." 2>/dev/null && pwd || echo /data/data/com.hm.ide/files/usr)}"
+export PREFIX
+if [ -x "$PREFIX/bin/hm-box" ] && "$PREFIX/bin/hm-box" --probe >/dev/null 2>&1; then
+    exec "$PREFIX/bin/hm-box" notify "$@"
+fi
+exec /system/bin/sh "$PREFIX/libexec/hm-notify.sh" "$@"

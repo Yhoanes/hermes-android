@@ -1,0 +1,2 @@
+Hermes Agent for Android (ARM64 Bionic + Python 3.14 glibc runtime)
+Use `hermes` for CLI, `pkg install <name>` for packages, `hm-daemon` for background tasks.

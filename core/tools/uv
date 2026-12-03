@@ -1,0 +1,8 @@
+#!/system/bin/sh
+case "$0" in */*) RBIN="$(cd "${0%/*}" && pwd)" ;; *) RBIN="$(pwd)" ;; esac
+RT="$(cd "$RBIN/.." && pwd)"
+unset LD_LIBRARY_PATH
+unset LD_PRELOAD
+export SSL_CERT_FILE="${SSL_CERT_FILE:-$RT/certs/ca-certificates.crt}"
+export UV_LINK_MODE="${UV_LINK_MODE:-copy}"
+exec "$RT/bin/uv.elf" "$@"
