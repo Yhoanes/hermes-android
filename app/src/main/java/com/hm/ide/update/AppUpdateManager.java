@@ -329,6 +329,15 @@ public final class AppUpdateManager {
     public static boolean isRemoteNewer(String installed, String remote) {
         int[] a = parseVersionParts(installed);
         int[] b = parseVersionParts(remote);
+        // Handle one-time upstream CalVer (e.g. 2026.9.24) -> SemVer (e.g. 0.23.6) migration.
+        boolean installedCalVer = a[0] >= 2020;
+        boolean remoteCalVer = b[0] >= 2020;
+        if (installedCalVer && !remoteCalVer) {
+            return true;
+        }
+        if (!installedCalVer && remoteCalVer) {
+            return false;
+        }
         for (int i = 0; i < a.length; i++) {
             if (b[i] != a[i]) {
                 return b[i] > a[i];

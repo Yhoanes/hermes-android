@@ -388,8 +388,8 @@
   window.__HM_ANDROID_PLATFORM__ = {
     getAppVersion: function () {
       var host = getHost();
-      try { if (host && typeof host.getAppVersion === "function") return host.getAppVersion() || "2026.9.24-r1"; } catch (_) {}
-      return "2026.9.24-r1";
+      try { if (host && typeof host.getAppVersion === "function") return host.getAppVersion() || "0.23.6-r1"; } catch (_) {}
+      return "0.23.6-r1";
     },
     pickDirectory: pickDirectoryNative,
     openExternal: openExternalNative,

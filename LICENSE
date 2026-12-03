@@ -3,7 +3,7 @@ PART I: OPEN-SOURCE NON-COMMERCIAL & MANDATORY ATTRIBUTION LICENSE (BY-NC)
 ================================================================================
 
 Copyright (c) 2026 Yhoanes (https://github.com/Yhoanes/hermes-android)
-All rights reserved over Hermes Agent for Android (v2026.9.24-r1 and subsequent
+All rights reserved over Hermes Agent for Android (v0.23.6-r1 and subsequent
 releases), including the standalone Android host architecture, native Rust
 libhm_bootstrap.so Zstandard extraction engine, capability-hardened WebView &
 OAuth bridge, native Rust hm-box multicall runtime, 1-Tap ARM64 MCP Plugins Hub

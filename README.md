@@ -6,10 +6,10 @@
 
   <h1 align="center">Hermes Agent for Android</h1>
 
-  <p><font color="#7d8590">Standalone <b>Nous Research Hermes Agent (<code>v2026.9.24</code>)</b> autonomous AI agent, Gateway &amp; native <b>ARM64 Android</b> APK — created and engineered by <a href="https://github.com/Yhoanes"><b>Yhoanes</b></a> (zero PRoot, zero Termux, zero Electron, zero root, zero Gradle).</font></p>
+  <p><font color="#7d8590">Standalone <b>Nous Research Hermes Agent (<code>v0.23.6</code>)</b> autonomous AI agent, Gateway &amp; native <b>ARM64 Android</b> APK — created and engineered by <a href="https://github.com/Yhoanes"><b>Yhoanes</b></a> (zero PRoot, zero Termux, zero Electron, zero root, zero Gradle).</font></p>
 
   <p>
-    <code>v2026.9.24-r1</code> &nbsp;&bull;&nbsp;
+    <code>v0.23.6-r1</code> &nbsp;&bull;&nbsp;
     <code>Android 9.0+ (API 28+)</code> &nbsp;&bull;&nbsp;
     <code>Direct Kernel execve() ARM64</code> &nbsp;&bull;&nbsp;
     <code>Isolated glibc 2.44 + CPython 3.14.9</code> &nbsp;&bull;&nbsp;
@@ -38,7 +38,7 @@
 
 ## Architectural Overview
 
-**Hermes Agent for Android (`v2026.9.24-r1`)** brings the complete open-source [**Nous Research Hermes Agent**](https://github.com/NousResearch/hermes-agent) — including its official **Browser-Hosted Desktop Webapp** (`React 19` + `Vite 8` + `Tailwind 4` + `Shiki` + `CodeMirror` + `Xterm 6`), full **`GatewayRunner`** backend (`/api/ws` session authority, `/api/host-terminal` PTY, built-in Cron scheduler, Multi-Bot orchestration, and 20+ Messaging Platform Adapters) — directly to Android phones and tablets as a self-contained **ARM64** native APK (`com.hm.ide`).
+**Hermes Agent for Android (`v0.23.6-r1`)** brings the complete open-source [**Nous Research Hermes Agent**](https://github.com/NousResearch/hermes-agent) — including its official **Browser-Hosted Desktop Webapp** (`React 19` + `Vite 8` + `Tailwind 4` + `Shiki` + `CodeMirror` + `Xterm 6`), full **`GatewayRunner`** backend (`/api/ws` session authority, `/api/host-terminal` PTY, built-in Cron scheduler &amp; Cron Inbox, Multi-Bot orchestration, and 20+ Messaging Platform Adapters) — directly to Android phones and tablets as a self-contained **ARM64** native APK (`com.hm.ide`).
 
 Instead of slow `proot-distro` containers, virtualized Linux VMs, or remote cloud relays, **Hermes Agent for Android** runs natively on mobile ARM64 silicon via direct Linux kernel `execve()`: combining a zero-dependency **Native Rust + Zstandard JNI bootstrap engine (`libhm_bootstrap.so`)**, an isolated **`glibc 2.44` + `CPython 3.14.9`** runtime (`PT_INTERP` patched via LIEF + `$ORIGIN/../lib` RPATH + `uvloop` + **118 prebuilt `aarch64` cp314 binary wheels** + static ARM64 **`uv 0.13.5`**), hardware-backed **Android Keystore AES-256-GCM** vault protection, and a full **10-byte parity Android Bionic Linux userspace** (`/data/user/0/com.hm.ide/files/usr`) powered by **`hm-box`**.
 
@@ -141,14 +141,14 @@ Connect **Telegram** (with QR Quick Setup), **Discord**, **Slack**, **WhatsApp**
 ## Installation &amp; Building From Source
 
 ### Option A — Install Official Signed Production Release APK (OTA-Enabled)
-1. Download `HermesAgent-v2026.9.24-r1.apk` from [**GitHub Releases**](https://github.com/Yhoanes/hermes-android/releases/latest).
+1. Download `HermesAgent-v0.23.6-r1.apk` from [**GitHub Releases**](https://github.com/Yhoanes/hermes-android/releases/latest).
 2. Install on your Android phone or tablet (future releases update seamlessly in-place via **Settings &rarr; About &rarr; Updates**):
    ```bash
    # Via ADB from PC:
-   adb install -r HermesAgent-v2026.9.24-r1.apk
+   adb install -r HermesAgent-v0.23.6-r1.apk
 
    # Or on-device via AGY ADB Bridge / Shizuku:
-   rish -c "pm install -r /sdcard/Download/HermesAgent-v2026.9.24-r1.apk"
+   rish -c "pm install -r /sdcard/Download/HermesAgent-v0.23.6-r1.apk"
    ```
 
 > [!NOTE]

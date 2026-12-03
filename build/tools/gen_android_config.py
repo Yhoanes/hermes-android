@@ -45,7 +45,7 @@ def main(argv):
     pkg = env.get("PKG", "com.hm.ide")
     port = env.get("PORT", "45237")
     port_dev = env.get("PORT_DEV", "45238")
-    core_version = env.get("CORE_VERSION", "2026.9.24-r1")
+    core_version = env.get("CORE_VERSION", "0.23.6")
     oauth_scheme = env.get("OAUTH_SCHEME", "hermes")
     app_name = env.get("APP_NAME", "Hermes Agent")
     min_api = env.get("MIN_API", "28")

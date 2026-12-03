@@ -150,7 +150,7 @@ def _install_android_routes(web_mod) -> None:
                 "ok": True,
                 "android": True,
                 "surface": getattr(app.state, "ui_surface", "webapp"),
-                "version": os.environ.get("HERMES_APP_VERSION", "2026.9.24"),
+                "version": os.environ.get("HERMES_APP_VERSION", "0.23.6"),
             },
             headers={"Cache-Control": "no-store"},
         )
