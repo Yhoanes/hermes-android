@@ -7,7 +7,7 @@
 #   web/ -> assets/web/{__hm_android_boot.js,__hm_plugins_catalog.json,hermes-icon.png}
 #   env/{pkg,overlay,bootstrap} -> assets/env/*
 #   gen_android_config + aapt (R.java) -> javac -> d8 -> aapt -> zip (-0 archives)
-#   -> zipalign -> apksigner -> dist/HermesAgent-v0.23.6-r1.apk -> apksigner verify
+#   -> zipalign -> apksigner -> dist/HermesAgent-v1.0.0-r1.apk -> apksigner verify
 #
 # Flags:
 #   --dev   build side-by-side dev edition (com.hm.dev, Hermes Agent Dev, port 45238)

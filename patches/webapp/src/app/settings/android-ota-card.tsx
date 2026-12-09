@@ -40,7 +40,7 @@ export function AndroidOtaCard() {
     return null
   }
 
-  const installedVersion = state.installedVersion || platform.getAppVersion() || '0.23.6-r1'
+  const installedVersion = state.installedVersion || platform.getAppVersion() || '1.0.0-r1'
   const targetVersion = state.version || state.update?.version || ''
   const isChecking = state.type === 'checking for updates'
   const isAvailable = state.type === 'available for download'

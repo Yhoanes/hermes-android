@@ -129,15 +129,20 @@
     var st = document.createElement("style");
     st.id = "hm-android-oled-css";
     st.textContent = [
-      ":root.dark, [data-theme='dark'], [data-color-scheme='dark'], html.dark {",
+      ":root.dark, [data-theme='dark'], [data-color-scheme='dark'], html.dark, :root[data-shell='portal'].dark {",
       "  --background: #000000 !important;",
       "  --color-background: #000000 !important;",
       "  --ui-bg-primary: #000000 !important;",
       "  --ui-bg-canvas: #000000 !important;",
+      "  --ui-bg-chrome: #000000 !important;",
+      "  --ui-chat-surface-background: #000000 !important;",
       "  --ui-bg-secondary: #08080a !important;",
       "  --ui-bg-elevated: #101014 !important;",
       "  --sidebar: #000000 !important;",
       "  --sidebar-background: #000000 !important;",
+      "  --portal-skin-window: #000000 !important;",
+      "  --portal-surface-canvas: #000000 !important;",
+      "  --portal-surface-tint: #000000 !important;",
       "  --card: #0a0a0d !important;",
       "  --popover: #101014 !important;",
       "}",
@@ -388,8 +393,8 @@
   window.__HM_ANDROID_PLATFORM__ = {
     getAppVersion: function () {
       var host = getHost();
-      try { if (host && typeof host.getAppVersion === "function") return host.getAppVersion() || "0.23.6-r1"; } catch (_) {}
-      return "0.23.6-r1";
+      try { if (host && typeof host.getAppVersion === "function") return host.getAppVersion() || "1.0.0-r1"; } catch (_) {}
+      return "1.0.0-r1";
     },
     pickDirectory: pickDirectoryNative,
     openExternal: openExternalNative,

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.hm.ide"
-    android:versionCode="2030023061"
-    android:versionName="0.23.6-r1">
+    android:versionCode="2030100001"
+    android:versionName="1.0.0-r1">
 
     <!-- targetSdk 28 is REQUIRED: Android 10+ (W^X) only allows exec of a binary
          from the app data dir when the app targets API <= 28. The pure Bionic
